@@ -1,0 +1,8 @@
+spring:
+  datasource:
+    url: jdbc:mysql://${DB_HOST:mysql}:${DB_PORT:3306}/${DB_NAME:pet_platform}?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+    username: ${DB_USERNAME:pet_user}
+    password: ${DB_PASSWORD:change_me}
+
+server:
+  port: 8080
